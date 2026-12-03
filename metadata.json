@@ -2,7 +2,7 @@
   "name": "WhyTrail",
   "tagline": "An agent that explains why a metric changed, and shows the query behind every number.",
   "track": "TRACK 02 - The Agent That Can Explain Why",
-  "team": "Wei Fang Solo",
+  "team": "Solo",
   "entry_points": {
     "cli": "python -m whytrail --mock \"<question>\"",
     "http": "python run.py  ->  POST /run"
